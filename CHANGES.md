@@ -1,6 +1,6 @@
 This file describes changes in the GAP package 'XGAP'.
 
-## Unreleased
+## 4.34 (2026-12-08)
 
 * Require GAP >= 4.11
 * Fix the "SelectedGroups to GAP" menu entry, which raised an error
@@ -13,6 +13,10 @@ This file describes changes in the GAP package 'XGAP'.
   in GAP
 * Avoid a warning about InstallValue when loading in GAP >= 4.15
 * Make the test suite run tests and report failures
+* Fix XGAP opening its window but not starting GAP with GAP >= 4.13,
+  which no longer has `bin/<arch>/gap`
+* Build with a single configure script; this fixes the build when
+  `CC` or a configure option contains a space
 
 ## 4.33 (2025-09-14)
 
