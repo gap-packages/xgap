@@ -39,7 +39,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := false,
     Email         := "max@9hoeffer.de",
-    WWWHome       := "http://www-groups.mcs.st-and.ac.uk/~neunhoef",
+    WWWHome       := "https://www.math.rwth-aachen.de/~Max.Neunhoeffer/",
   ),
 ],
 
