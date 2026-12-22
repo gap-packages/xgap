@@ -36,7 +36,7 @@ NOT OPERATIONAL BUT PLANNED:
 The following methods for GraphicSheets are new in XGAP4:
 
   Callback( <sheet>, <name>, <args> );
-    call all callback stored under <name>
+    call all callbacks stored under <name>
   InstallCallback( <sheet>, <name>, <func> );
     used to install callbacks, necessary instead of InstallGSMethod, 
     the following names have special, predefined meaning:
@@ -269,7 +269,7 @@ d) Dialogs:
 
    The first type ("OKcancel") asks for one input line and returns this
    line if the user clicks the OK button or false if she clicks
-   "Cancel". The seconds ("Filename") leads to a file selector box, and
+   "Cancel". The second ("Filename") leads to a file selector box, and
    returns either a full pathname or false. A <default> can be supplied as
    second parameter.
 

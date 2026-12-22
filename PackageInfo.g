@@ -61,7 +61,7 @@ ArchiveURL      := Concatenation( ~.SourceRepository.URL,
 ArchiveFormats := ".tar.gz",
 
 AbstractHTML := 
-  "The <span class=\"pkgname\">XGAP</span> package allows to use graphics in GAP.",
+  "The <span class=\"pkgname\">XGAP</span> package allows one to use graphics in GAP.",
 
 PackageDoc := rec(
   BookName  := "XGAP",
