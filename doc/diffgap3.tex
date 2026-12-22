@@ -46,7 +46,7 @@ is only one generic program to display subgroup lattices interactively
 placed in a ``finite size'' level or in an ``infinity'' level. See
 "levelsintro" for details.
 
-A new logging facility allows to automatically produce a protocol of
+A new logging facility allows one to automatically produce a protocol of
 the actions the user performs via mouse clicks. This is convenient
 because the normal {\GAP} command script contains no useful
 information about the selected entries in the menus. See
@@ -59,7 +59,7 @@ by Michael Ringe. The code for this link is also included in {\XGAP4}.
 
 Code for the display of graphic graphs is planned but not yet completed.
 
-The user of {\XGAP} should not realize much of those changes (except of
+The user of {\XGAP} should not realize many of those changes (except of
 course the name of the function to display a subgroup lattice). The
 programmer on the other hand has to get used to the new techniques. It was
 not in all places possible to achieve total compatibility for existing
@@ -85,7 +85,7 @@ All {\GAP} objects corresponding to graphic sheets and graphic objects are
 no longer records but component objects. This means that the programmer can 
 no longer mess around in the data structures. If you want to add new
 fields, then you have to use inheritance and define new categories. This
-means also that the (internal) data structures of sheets has changed
+means also that the (internal) data structures of sheets have changed
 massively. Programs that try to access record components of old {\XGAP}
 structures will no longer work!
 
@@ -110,7 +110,7 @@ with a minus sign, it will become a separating line instead of a real menu
 entry. This disturbed the numbering of the menu entries, such that `Enable' 
 and `Check' did not work on the correct entry. This bug is fixed in
 {\XGAP4} so code which contained a workaround for this bug has to be
-changed. `Enable' and `Check' behave now like expected and documented in
+changed. `Enable' and `Check' behave now as expected and documented in
 "Enable" and "Check".
 
 
